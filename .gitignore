@@ -1,0 +1,21 @@
+# Sessions & TData (never commit)
+sessions/*.session
+sessions/*.session-journal
+tdata/
+
+# Binaries & Logs
+Telegram.exe
+Updater.exe
+modules/
+*.log
+log.txt
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+*.env
+.DS_Store
+Thumbs.db
