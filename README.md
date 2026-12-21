@@ -15,7 +15,7 @@ Converts Telethon `.session` files into Telegram Desktop `tdata` format using `o
    ```bash
    pip install -r requirements.txt
    ```
-2. Download **Telegram Desktop Portable** and place `Telegram.exe` in the project root folder (excluded from repo due to GitHub's 100 MB file size limit).
+2. Download `Telegram.exe` from the [**Releases (`v1.0.0`)**](https://github.com/azaboi/telethon-session-to-tdata/releases/tag/v1.0.0) page and place it in the project root folder (hosted in Releases because it exceeds GitHub's 100 MB Git file limit).
 3. Put your Telethon `.session` files inside the `sessions/` folder.
 4. Run `och.bat` or `python bot.py`.
 5. After inspecting an opened Telegram session, type `1` in the console to close it and move to the next session.
